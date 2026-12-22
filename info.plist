@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.herdr.tab-switcher</string>
+	<key>connections</key>
+	<dict>
+		<key>A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>C3D4E5F6-A7B8-4C9D-0E1F-2A3B4C5D6E7F</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>D4E5F6A7-B8C9-4D0E-1F2A-3B4C5D6E7F8A</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>herdr</string>
+	<key>description</key>
+	<string>Search and switch herdr tabs directly from Alfred.</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>herdr Tab Switcher</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>2</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>hd</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>Loading herdr tabs...</string>
+				<key>script</key>
+				<string>export PYTHONPATH="${PWD}:${PYTHONPATH:-}"
+/usr/bin/python3 src/main.py "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>Search by tab name, workspace, or machine</string>
+				<key>title</key>
+				<string>Search and switch herdr tabs</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>export PYTHONPATH="${PWD}:${PYTHONPATH:-}"
+/usr/bin/python3 src/action.py "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>keyword</key>
+				<string>hdr</string>
+				<key>subtext</key>
+				<string>Jump directly to the most recent alert (blocked/done) tab</string>
+				<key>text</key>
+				<string>Jump to recent herdr alert tab</string>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>C3D4E5F6-A7B8-4C9D-0E1F-2A3B4C5D6E7F</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>export PYTHONPATH="${PWD}:${PYTHONPATH:-}"
+/usr/bin/python3 src/jump.py</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>D4E5F6A7-B8C9-4D0E-1F2A-3B4C5D6E7F8A</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>herdr Tab Switcher Alfred Workflow
+
+Usage:
+hd [query]
+hdr (jump to recent alert tab)
+
+Variables:
+- HERDR_PATH: Path to the herdr executable (default: ~/.local/bin/herdr)
+- PREFIX: herdr prefix key (default: ctrl+b)
+- TIMEOUT_MS: CLI call timeout in milliseconds (default: 5000)
+- HERDR_CACHE_TTL: Remote machine tab cache TTL in seconds (default: 10.0)
+</string>
+	<key>uidata</key>
+	<dict>
+		<key>A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D</key>
+		<dict>
+			<key>xpos</key>
+			<integer>60</integer>
+			<key>ypos</key>
+			<integer>100</integer>
+		</dict>
+		<key>B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E</key>
+		<dict>
+			<key>xpos</key>
+			<integer>280</integer>
+			<key>ypos</key>
+			<integer>100</integer>
+		</dict>
+		<key>C3D4E5F6-A7B8-4C9D-0E1F-2A3B4C5D6E7F</key>
+		<dict>
+			<key>xpos</key>
+			<integer>60</integer>
+			<key>ypos</key>
+			<integer>240</integer>
+		</dict>
+		<key>D4E5F6A7-B8C9-4D0E-1F2A-3B4C5D6E7F8A</key>
+		<dict>
+			<key>xpos</key>
+			<integer>280</integer>
+			<key>ypos</key>
+			<integer>240</integer>
+		</dict>
+	</dict>
+	<key>variables</key>
+	<dict>
+		<key>HERDR_PATH</key>
+		<string>~/.local/bin/herdr</string>
+		<key>PREFIX</key>
+		<string>ctrl+b</string>
+		<key>TIMEOUT_MS</key>
+		<string>5000</string>
+	</dict>
+	<key>variablesdontexport</key>
+	<array/>
+	<key>version</key>
+	<string>0.1.0</string>
+	<key>webaddress</key>
+	<string></string>
+</dict>
+</plist>
