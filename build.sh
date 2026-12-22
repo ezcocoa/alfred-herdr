@@ -37,6 +37,7 @@ base_dir = os.path.abspath(".")
 files_to_pack = [
     "info.plist",
     "README.md",
+    "LICENSE",
     "icon.png",
 ]
 

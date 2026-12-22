@@ -1,8 +1,14 @@
 # herdr Tab Switcher for Alfred
 
+<img src="icon.png" alt="herdr Tab Switcher icon" width="96">
+
 herdr Tab Switcher is an Alfred workflow that lets you search and switch between `herdr` tabs across your local machine and configured remote machines directly from Alfred. It also lets you send prompts directly to agents running inside tabs and jump immediately to tabs requiring attention.
 
 This is an unofficial community project and is not affiliated with, endorsed by, or sponsored by herdr or Alfred.
+
+![Alfred list of herdr tabs from the local machine and a remote machine](assets/images/search.svg)
+
+*The images in this README are illustrations with sample data, not screenshots. Your Alfred theme will look different.*
 
 ## Features
 
@@ -51,6 +57,8 @@ To build the workflow package from source:
 
 ### Send a prompt to an agent (`Tab`)
 
+![Alfred prompt mode sending text to a tab's agent](assets/images/prompt.svg)
+
 1. Open Alfred, type `hd`, and navigate to a tab in the list.
 2. Press `Tab` to enter prompt mode.
    The input field populates with `@<machine>/<tab_id> `.
@@ -61,6 +69,8 @@ To build the workflow package from source:
 4. The workflow dispatches the prompt to the tab's active agent via `herdr agent prompt` and displays a macOS notification with the result. Focus remains in your current window.
 
 ### Jump to recent alert (`hdr`)
+
+![hdr flow from keyword to focused tab](assets/images/jump.svg)
 
 1. Open Alfred and type `hdr`.
 2. Press `Enter`.
@@ -86,3 +96,7 @@ You can configure the following environment variables in the Alfred Workflow set
 - **Unverified live actions**: `hdr` alert jumping and real prompt delivery have not been verified in a live session.
 - **Active overlay conflicts**: Key sequences sent to navigate between machines may misbehave if another `herdr` modal overlay or copy mode is open.
 - **Ghostty dependency**: Window activation and keystroke automation rely on Ghostty's AppleScript dictionary and do not support other terminal emulators (such as Terminal.app or iTerm2).
+
+## License
+
+[MIT](LICENSE)
