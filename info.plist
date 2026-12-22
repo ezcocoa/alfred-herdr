@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>bundleid</key>
-	<string>com.herdr.tab-switcher</string>
+	<string>com.ezcocoa.herdr-tab-switcher</string>
 	<key>connections</key>
 	<dict>
 		<key>A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D</key>
@@ -34,9 +34,9 @@
 		</array>
 	</dict>
 	<key>createdby</key>
-	<string>herdr</string>
+	<string>ezcocoa</string>
 	<key>description</key>
-	<string>Search and switch herdr tabs directly from Alfred.</string>
+	<string>Search and switch herdr tabs from Alfred (unofficial)</string>
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
@@ -164,18 +164,18 @@
 		</dict>
 	</array>
 	<key>readme</key>
-	<string>herdr Tab Switcher Alfred Workflow
+	<string>## Usage
 
-Usage:
-hd [query]
-hdr (jump to recent alert tab)
+- `hd` lists herdr tabs. Enter switches to a tab, Tab starts a prompt for its agent.
+- `hdr` jumps to a tab whose agent is blocked or done.
 
-Variables:
-- HERDR_PATH: Path to the herdr executable (default: ~/.local/bin/herdr)
-- PREFIX: herdr prefix key (default: ctrl+b)
-- TIMEOUT_MS: CLI call timeout in milliseconds (default: 5000)
-- HERDR_CACHE_TTL: Remote machine tab cache TTL in seconds (default: 10.0)
-</string>
+## Requirements
+
+herdr (tested with 0.9.1), Ghostty, and /usr/bin/python3 from the Xcode Command Line Tools. Set HERDR_PATH and PREFIX in the workflow variables if yours differ.
+
+Unofficial project, not affiliated with herdr or Alfred. Switching the visible screen to a remote machine, `hdr`, and prompt delivery have not been verified in a live session.
+
+Details: https://github.com/ezcocoa/alfred-herdr</string>
 	<key>uidata</key>
 	<dict>
 		<key>A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D</key>
@@ -221,6 +221,6 @@ Variables:
 	<key>version</key>
 	<string>0.1.0</string>
 	<key>webaddress</key>
-	<string></string>
+	<string>https://github.com/ezcocoa/alfred-herdr</string>
 </dict>
 </plist>
